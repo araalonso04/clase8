@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <h2>Aura of Silk</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#" data-view="dashboard" class="active">Dashboard</a></li>
+            <li><a href="#" data-view="pedidos">Pedidos</a></li>
+            <li><a href="#" data-view="clientes">Clientes</a></li>
+            <li><a href="#" data-view="productos">Productos</a></li>
+            <li><a href="#" data-view="servicios">Servicios</a></li>
+            <li><a href="#" data-view="marketing">Marketing</a></li>
+            <li><a href="#" data-view="otros">Otros</a></li>
+        </ul>
+        <div class="settings">
+            <a href="#" data-view="ajustes">Ajustes</a>
+        </div>
+    </aside>
+    <div class="main-content">
+        <header>
+            <div class="header-left">
+                <input type="text" placeholder="Buscar...">
+            </div>
+            <div class="header-right">
+                <div class="notifications">
+                    <img src="https://i.imgur.com/s6w5v1S.png" alt="Notifications">
+                </div>
+                <div class="profile">
+                    <img src="https://i.imgur.com/M2pCIzX.png" alt="Profile">
+                </div>
+            </div>
+        </header>
+        <main id="app-root"></main>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
